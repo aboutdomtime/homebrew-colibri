@@ -1,15 +1,15 @@
 class Colibri < Formula
   desc "Run GLM-5.2 locally with a tiny C engine"
   homepage "https://github.com/JustVugg/colibri"
-  version "2.2.0"
+  version "2.3.0"
   license "Apache-2.0"
 
   depends_on :macos
   depends_on arch: :arm64
   depends_on "python@3.14"
 
-  url "https://github.com/JustVugg/colibri/releases/download/v2.2.0/colibri-v2.2.0-macos-arm64.tar.gz"
-  sha256 "6fce6e344131e527f904d012e2701044345e615be5a2ca3611f6b2f905d864d9"
+  url "https://github.com/JustVugg/colibri/releases/download/v2.3.0/colibri-v2.3.0-macos-arm64.tar.gz"
+  sha256 "979c2ee33e6e272de11769e7c96820bf1c16ca06256978f8fce35f6da8878fb3"
 
   livecheck do
     url "https://github.com/JustVugg/colibri/releases/latest"
@@ -30,6 +30,6 @@ class Colibri < Formula
 
   test do
     output = shell_output("#{bin}/coli --version 2>&1")
-    assert_match "2.2.0", output
+    assert_match "2.3.0", output
   end
 end
